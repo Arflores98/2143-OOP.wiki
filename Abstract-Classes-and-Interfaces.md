@@ -1,6 +1,6 @@
 # Abstract Classes and Interfaces
 ## Abstract Classes 
-- An abstract class is a cornerstone of polymorphism in C++. It allows you to define a common interface for a group of related classes while leaving the implementation details to the derived classes.
+> An abstract class is a cornerstone of polymorphism in C++. It allows you to define a common interface for a group of related classes while leaving the implementation details to the derived classes.
 * An
 * It acts
 * Abstract

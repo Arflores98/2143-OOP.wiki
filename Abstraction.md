@@ -2,9 +2,7 @@
 > Abstraction is a fundamental concept in object-oriented programming (OOP) that focuses on hiding the implementation details of a system and exposing only the relevant or essential features to the user. It allows developers to focus on what an object does rather than how it does it.
 
 1. Hiding Complexity:
-
-***
-* Implementation details are hidden, and only the necessary interface is exposed.
+**  Implementation details are hidden, and only the necessary interface is exposed.
 2. Simplify Usage:
 * By providing a simplified interface, abstraction makes systems easier to use and maintain.
 3. Achieved Using:

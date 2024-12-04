@@ -64,6 +64,6 @@ public:
 
 Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/
 
-#### Key Differences:
+### Key Differences:
 1. Abstract Class: Can have member variables, constructors, and both pure virtual and regular methods.
 2. Interface: Typically, a class with all methods as pure virtual and no data members (to mimic interfaces in other languages).

@@ -1,4 +1,3 @@
-# Abstraction
 ## Abstraction
 > Abstraction is a fundamental concept in object-oriented programming (OOP) that focuses on hiding the implementation details of a system and exposing only the relevant or essential features to the user. It allows developers to focus on what an object does rather than how it does it.
 
@@ -15,3 +14,35 @@
 * High-level abstraction focuses on overall functionality (e.g., "send email").
 * Low-level abstraction focuses on detailed implementation (e.g., SMTP communication).
 
+## Example code:
+```cpp
+#include <iostream>
+using namespace std;
+
+// Abstract class
+class Vehicle {
+public:
+    virtual void start() const = 0; // Pure virtual function (abstract method)
+
+    void fuelUp() const {          // Concrete method (non-abstract)
+        cout << "Filling fuel..." << endl;
+    }
+
+    virtual ~Vehicle() {}
+};
+
+// Derived class providing implementation
+class Car : public Vehicle {
+public:
+    void start() const override {
+        cout << "Car starts with a key." << endl;
+    }
+};
+
+class Bike : public Vehicle {
+public:
+    void start() const override {
+        cout << "Bike starts with a button." << endl;
+    }
+};
+```

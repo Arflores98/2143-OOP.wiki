@@ -17,9 +17,13 @@ using namespace std;
 // Abstract class
 class Shape {
 public:
-    virtual void draw() = 0; // Pure virtual function
-    virtual ~Shape() {} // Virtual destructor
-};
+    // Pure virtual function
+    virtual void draw() const = 0;
+
+    // A normal (non-pure) virtual function
+    virtual void displayArea() const {
+        cout << "Area calculation not implemented." << endl;
+    }
 ```
 ## Interfaces
 * It defines
@@ -32,8 +36,34 @@ public:
 
 ### Code Example:
 ```cpp
+#include <iostream>
+using namespace std;
+
+// Interface
+class Printable {
+public:
+    virtual void print() const = 0;
+    virtual ~Printable() {}
+};
+
+class Document : public Printable {
+public:
+    void print() const override {
+        cout << "Printing document..." << endl;
+    }
+};
+
+class Image : public Printable {
+public:
+    void print() const override {
+        cout << "Printing image..." << endl;
+    }
+};
 ```
 ![image](https://github.com/user-attachments/assets/4388c263-b343-4100-bb10-88f6672dad03)
 
 Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/
 
+#### Key Differences:
+1. Abstract Class: Can have member variables, constructors, and both pure virtual and regular methods.
+2. Interface: Typically, a class with all methods as pure virtual and no data members (to mimic interfaces in other languages).

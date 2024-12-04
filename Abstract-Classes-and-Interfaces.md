@@ -1,5 +1,4 @@
-## Abstract Classes and Interfaces
-### Abstract Classes
+## Abstract Classes
 * An
 * It acts
 * Abstract
@@ -21,7 +20,7 @@ public:
     virtual ~Shape() {} // Virtual destructor
 };
 ```
-### Interfaces
+## Interfaces
 * It defines
 * In C++
 

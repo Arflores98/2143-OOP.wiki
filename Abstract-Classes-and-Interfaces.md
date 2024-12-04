@@ -1,3 +1,4 @@
+# Abstract Classes and Interfaces
 ## Abstract Classes
 * An
 * It acts
@@ -33,4 +34,5 @@ public:
 ```cpp
 ```
 ![image](https://github.com/user-attachments/assets/4388c263-b343-4100-bb10-88f6672dad03)
+Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/
 

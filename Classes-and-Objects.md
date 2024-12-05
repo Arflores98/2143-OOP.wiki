@@ -64,5 +64,5 @@ The Ford is driving at 150 km/h.
 |   Purpose   |Defines attributes and methods for its objects.	|Uses attributes and methods defined in the class |
 | Example |Car is a class | car1 and car2 are objects of the Car class. |
 
-## Conclusion:
+### Conclusion:
 Classes and objects are fundamental to OOP, enabling modular, reusable, and intuitive program design.

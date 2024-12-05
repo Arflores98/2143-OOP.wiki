@@ -2,6 +2,7 @@
 ## Abstract Classes 
 > An abstract class is a cornerstone of polymorphism in C++. It allows you to define a common interface for a group of related classes while leaving the implementation details to the derived classes.
 
+* A class that contains at least one pure virtual function and can't be instantiated directly.
 * Must be overridden in any derived class; otherwise, the derived class will also be abstract.
 * Example:
 ``` cpp

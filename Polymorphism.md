@@ -9,7 +9,7 @@ It's the ability of a single interface, function, or operator to behave differen
 
 ### Examples code:
    - **Function Overloading**:
-     ```cpp
+ ```cpp
      #include <iostream>
      using namespace std;
 
@@ -33,7 +33,7 @@ It's the ability of a single interface, function, or operator to behave differen
      ```
 
 ### - Example code **(Operator Overloading)**:
-     ```cpp
+```cpp
      class Complex {
      public:
          double real, imag;
@@ -50,7 +50,7 @@ It's the ability of a single interface, function, or operator to behave differen
    - The decision about which function to invoke is made at runtime based on the object type.
 
 ### Example code:
-   ```cpp
+```cpp
    #include <iostream>
    using namespace std;
 

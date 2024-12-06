@@ -126,3 +126,5 @@ Source: https://www.geeksforgeeks.org/multiple-inheritance-in-c/?ref=gcse_outind
 1. Avoid multiple inheritance if possible, as it can lead to ambiguity and complexity.
 2. Use interfaces (pure abstract classes) to simulate multiple inheritance when behavior needs to be shared without data members.
 3. Prefer composition over inheritance if functionality can be modeled without hierarchical relationships.
+
+Source: Code Snippets: ChatGPT

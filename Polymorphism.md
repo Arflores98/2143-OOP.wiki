@@ -30,7 +30,7 @@ It's the ability of a single interface, function, or operator to behave differen
          cout << calc.add(2.5, 3.7) << endl;    // Calls add(double, double)
          return 0;
      }
-     ```
+```
 
 ### - Example code **(Operator Overloading)**:
 ```cpp
@@ -43,7 +43,7 @@ It's the ability of a single interface, function, or operator to behave differen
              return Complex(real + other.real, imag + other.imag);
          }
      };
-     ```
+```
 
 2. **Runtime Polymorphism** (Dynamic Binding/Late Binding):
    - Achieved through inheritance and virtual functions.
@@ -86,7 +86,7 @@ It's the ability of a single interface, function, or operator to behave differen
        delete shape2;
        return 0;
    }
-   ```
+```
 
 ### Output:
    ```
@@ -112,8 +112,6 @@ It's the ability of a single interface, function, or operator to behave differen
 2. **Virtual Functions**: Essential for enabling late binding in C++.
 
 3. **Function Overriding**: Allows derived classes to provide specific implementations of base class methods.
-
----
 
 ### **Real-World Analogy**
 

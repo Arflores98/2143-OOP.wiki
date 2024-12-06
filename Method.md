@@ -1,5 +1,5 @@
 # Method
-In object-oriented programming (OOP), a method is a function that is defined within a class and is associated with an object. Methods describe the behavior or operations that an object of the class can perform.
+A method is a function that is defined within a class and is associated with an object. Methods describe the behavior or operations that an object of the class can perform.
 
 ## Characteristics:
 1.Belongs to a Class:

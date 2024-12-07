@@ -85,12 +85,12 @@ int main() {
 |Scope |Shared accross all instances of the class |Can access only static members of the class |
 |Lifetime |Exists for the entire duration of the program |Exists independently of the instances |
 
-### Use Cases
-1. Static Variables:
-- Keeping track of data that is shared across all instances of a class (e.g., counting objects).
-- Implementing constants for a class.
-2. Static Methods:
-- Utility functions that do not depend on instance-specific data (e.g., mathematical operations, configuration settings).
-- Factory methods to create objects.
+### **Use Cases**:
+1. **Static Variables**:
+    - Keeping track of data that is shared across all instances of a class (e.g., counting objects).
+    - Implementing constants for a class.
+2. **Static Methods**:
+    - Utility functions that do not depend on instance-specific data (e.g., mathematical operations, configuration settings).
+    - Factory methods to create objects.
 
 Sources: Code Snippets: ChatGPT

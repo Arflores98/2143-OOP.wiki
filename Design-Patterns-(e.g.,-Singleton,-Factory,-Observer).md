@@ -185,3 +185,5 @@ Observer Observer2 received: Hello, Observers!
 |Singleton|Creational|Ensures only one instance of a class exists|Logger, configuration manager|
 |Factory|Creational|Creates objects without specifying exact class|GUI framework creating widgets|
 |Observer|Behavioral|Notifies multiple objects of state changes in one object|Event listeners in GUI applications|
+
+Sources: Code Snippets: ChatGPT

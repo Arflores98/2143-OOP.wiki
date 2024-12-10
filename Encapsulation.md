@@ -3,7 +3,7 @@ The bundling of data (attributes) and methods (functions) that operate on the da
 It helps protect the internal state of an object and ensures that access and modifications are controlled through well-defined interfaces.
 
 1. Data Hiding:
->* The internal state of the object is hidden from the outside world using access modifiers (private, protected, public).
+>* The internal state of the object is hidden from the outside world using access modifiers (`private`, `protected`, `public`).
 >* External code can only interact with the object through its public methods.
 
 2. Controlled Access:
@@ -13,7 +13,7 @@ It helps protect the internal state of an object and ensures that access and mod
 >* By encapsulating implementation details, changes to the internal code do not affect the external code using the object.
 
 4. Encapsulation in C++:
->* Attributes are usually declared private or protected.
+>* Attributes are usually declared `private` or `protected`.
 >* Public methods act as an interface to access or modify these attributes.
 
 ### Example code:
@@ -80,3 +80,5 @@ Source: https://www.geeksforgeeks.org/encapsulation-in-cpp/
 
 ### Conclusion:
 Encapsulation ensures that complex systems are easy to use, secure, and maintain, making it a cornerstone of object-oriented programming.
+
+Source: Code Snippets: ChatGPT

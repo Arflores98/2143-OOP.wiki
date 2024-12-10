@@ -1,5 +1,5 @@
 # Inheritance
-Inheritance is a fundamental concept in OOP that allows one class (the child class or subclass) to inherit the properties and behaviors of another class (the parent class or superclass). This enables reuse of existing code and facilitates the creation of hierarchical relationships between classes.
+Inheritance allows one class (the child class or subclass) to inherit the properties and behaviors of another class (the parent class or superclass). This enables reuse of existing code and facilitates the creation of hierarchical relationships between classes.
 
 1.Parent Class (Superclass):
 * The class whose members (attributes and methods) are inherited by another class.
@@ -17,7 +17,7 @@ Inheritance is a fundamental concept in OOP that allows one class (the child cla
 * Hybrid Inheritance: A combination of multiple inheritance types.
 
 4.Access Modifiers and Inheritance:
-* The visibility of the parent class members in the child class depends on their access level (**public, protected, private**).
+* The visibility of the parent class members in the child class depends on their access level (`public`, `protected`, `private`).
 
 ### Example code (Basic Inheritance):
 ```cpp
@@ -110,3 +110,5 @@ Dogs bark.
 
 ### Conclusion:
 Inheritance promotes modular, maintainable, and extensible code, making it a cornerstone of object-oriented programming.
+
+Source : Code Snippets: ChatGPT

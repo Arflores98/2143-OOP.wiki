@@ -5,8 +5,8 @@ A mechanism in programming that allows developers to manage runtime errors or ex
 * An event or condition that disrupts the normal flow of a program, such as division by zero, accessing invalid memory, or reading from a file that doesn't exist.
 
 2.Try-Catch Blocks:
-* **try:** A block of code where exceptions may occur
-* **catch:** A block of code to handle specific exceptions
+* `try`: A block of code where exceptions may occur
+* `catch`: A block of code to handle specific exceptions
 
 3.Throw:
 * Used to explicitly signal an exception in the program
@@ -54,3 +54,8 @@ int main() {
 
 ## End Note:
 By using exception handling, programs can handle errors predictably and maintain robust behavior, even in the face of unforeseen issues.
+
+Source : https://www.geeksforgeeks.org/exception-handling-c/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

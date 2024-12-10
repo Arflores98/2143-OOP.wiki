@@ -8,10 +8,10 @@ A class variable is a variable that is shared among all instances of a class. It
 3. Memory allocation:
     * Memory for class variables is allocated only once, when the class is loaded or declared.
 4. Declaration and definition:
-    * Class variables are declared within the class using the static keyword.
+    * Class variables are declared within the class using the `static` keyword.
     * They must be defined and initialized outside the class.
 5. Access:
-    * Can be accessed using either the class name (ClassName::variable) or an object of the class, though the former is preferred for clarity.
+    * Can be accessed using either the class name (`ClassName::variable`) or an object of the class, though the former is preferred for clarity.
 
 ### Example Code:
 ```cpp
@@ -48,6 +48,7 @@ Source: https://garycordero1690.medium.com/class-variables-vs-instance-variables
 * Local variables
 * Instance variables
 * Static variables
+
 ![image](https://github.com/user-attachments/assets/26a7e779-f70e-4a6f-b13b-972719f58127)
 
 

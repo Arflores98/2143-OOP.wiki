@@ -1,6 +1,6 @@
 # Abstract Classes and Interfaces
 ## Abstract Classes 
-> An abstract class is a cornerstone of polymorphism in C++. It allows you to define a common interface for a group of related classes while leaving the implementation details to the derived classes.
+> An abstract class is a cornerstone of polymorphism. It allows you to define a common interface for a group of related classes while leaving the implementation details to the derived classes.
 
 * A class that contains at least one pure virtual function and can't be instantiated directly.
 * Must be overridden in any derived class; otherwise, the derived class will also be abstract.
@@ -86,3 +86,8 @@ Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-inte
 ### Key Differences:
 1. Abstract Class: Can have member variables, constructors, and both pure virtual and regular methods.
 2. Interface: Typically, a class with all methods as pure virtual and no data members (to mimic interfaces in other languages).
+
+Source: https://www.geeksforgeeks.org/pure-virtual-functions-and-abstract-classes/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

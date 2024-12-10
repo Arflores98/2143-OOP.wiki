@@ -1,7 +1,7 @@
 # Access Modifiers
-Access modifiers in C++ control the visibility and accessibility of class members (variables and methods). They define how and where these members can be accessed. C++ provides three main access modifiers: public, private, and protected.
+Access modifiers control the visibility and accessibility of class members (variables and methods). They define how and where these members can be accessed. C++ provides three main access modifiers: public, private, and protected.
 
-## 1. Public:
+## 1. **Public:**
  >* Members declared as public are accessible from anywhere in the program.
  >* This includes access from outside the class or by objects of the class.
 ### Example code:
@@ -22,7 +22,7 @@ int main() {
     return 0;
 }
 ```
-## 2. Private:
+## 2. **Private:**
  >* Members declared as private are accessible only within the class in which they are defined.
  >* They cannot be accessed directly by objects of the class or from outside the class.
 ### Example code:
@@ -48,7 +48,7 @@ int main() {
 }
 
 ```
-## 3. Protected:
+## 3. **Protected:**
 >* Members declared as protected are accessible:
 >* * Within the class in which they are defined.
 >* * In derived classes (subclasses).
@@ -86,3 +86,8 @@ Source: https://www.educba.com/access-modifiers-in-c-plus-plus/
 1. Public: Use for members that should be accessible from anywhere (e.g., APIs, interfaces).
 2. Private: Use for members that should not be exposed and must be encapsulated within the class.
 3. Protected: Use for members that should be accessible in derived classes but not from outside.
+
+Source: https://www.geeksforgeeks.org/access-modifiers-in-c/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

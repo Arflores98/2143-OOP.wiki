@@ -6,7 +6,7 @@ A constructor is a special type of function in object-oriented programming that 
 >* The name of the constructor function must match the class name.
 
 2. No Return Type:
->* Constructors do not have a return type, not even void.
+>* Constructors do not have a return type, not even `void`.
 
 3. Automatic Invocation:
 >* Called automatically when an object is instantiated.
@@ -68,7 +68,7 @@ Brand: Toyota, Speed: 120 km/h
 A destructor is a special type of function in object-oriented programming that is automatically invoked when an object goes out of scope or is explicitly deleted. Its primary purpose is to release resources or perform cleanup operations (e.g., deallocate memory).
 
 1. Same Name as the Class:
->* Prefixed with a tilde (~), e.g., ~ClassName().
+>* Prefixed with a tilde (`~`), e.g., `~ClassName()`.
 2. No Return Type or Arguments:
 >* Destructors cannot take parameters and do not return values.
 3. Automatic Invocation:
@@ -117,3 +117,8 @@ Source: https://www.differencebetween.net/wp-content/uploads/2018/03/Constructor
 * Constructors and destructors play essential roles in managing the lifecycle of objects in programming, ensuring proper initialization and cleanup.
 * **Constructor:** A special member function executed when an object is created, used to initialize the object.
 * **Destructor:** A special member function executed when an object is destroyed, used to clean up resources.
+
+Source: https://www.geeksforgeeks.org/difference-between-constructor-and-destructor-in-c/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

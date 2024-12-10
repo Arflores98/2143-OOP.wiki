@@ -1,17 +1,17 @@
 # Multithreading in OOP
 A program to execute multiple threads concurrently, where each thread represents a separate path of execution. It is commonly used to perform multiple tasks simultaneously, enhancing the performance and responsiveness of an application.
 
-1.Concurrency:
-* Allows multiple threads to run in parallel or concurrently.
+1. Concurrency:
+    * Allows multiple threads to run in parallel or concurrently.
 
-2.Shared Resources:
-* Threads within a process share the same memory space, enabling resource sharing.
+2. Shared Resources:
+    * Threads within a process share the same memory space, enabling resource sharing.
 
-3.Independent Execution:
-* Each thread operates independently, allowing different tasks to run simultaneously.
+3. Independent Execution:
+    * Each thread operates independently, allowing different tasks to run simultaneously.
 
-4.Synchronization:
-* Mechanisms like mutexes, locks, and semaphores are used to manage access to shared resources and avoid race conditions.
+4. Synchronization:
+    * Mechanisms like mutexes, locks, and semaphores are used to manage access to shared resources and avoid race conditions.
 
 ### Example code (Basic Syntax of Threads):
 ```cpp
@@ -84,17 +84,17 @@ int main() {
 }
 ```
 ### Key Points:
-1.Minimize Shared Resources:
-* Reduce dependency on shared data to avoid synchronization overhead.
+1. Minimize Shared Resources:
+    * Reduce dependency on shared data to avoid synchronization overhead.
 
-2.Use Synchronization Wisely:
-* Use mutexes, locks, or other mechanisms to manage access to shared resources effectively.
+2. Use Synchronization Wisely:
+    * Use mutexes, locks, or other mechanisms to manage access to shared resources effectively.
 
-3.Avoid Deadlocks:
-* Design your program to avoid circular dependencies.
+3. Avoid Deadlocks:
+    * Design your program to avoid circular dependencies.
 
-4.Use Thread Pools:
-* Instead of creating and destroying threads repeatedly, use thread pools to manage thread lifecycle efficiently.
+4. Use Thread Pools:
+    * Instead of creating and destroying threads repeatedly, use thread pools to manage thread lifecycle efficiently.
 
 #### Side Note:
 C++ provides support for multithreading via the <thread> library (introduced in C++11). It allows the creation and management of threads.

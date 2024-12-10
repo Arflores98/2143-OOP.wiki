@@ -9,10 +9,10 @@ In programming, a collection is a container or data structure used to store mult
 >* **Maps:** Collections of key-value pairs.
 3. **Flexibility:** Collections can dynamically grow and shrink (e.g., std::vector in C++).
 4. **Examples in C++:**
->* **std::vector** (dynamic array).
->* **std::list** (doubly linked list).
->* **std::set** (sorted unique elements).
->* **std::map** (associative array).
+    * `std::vector` (dynamic array).
+    * `std::list` (doubly linked list).
+    * `std::set` (sorted unique elements).
+    * `std::map` (associative array).
 
 ### Example code (with vector):
 ```cpp
@@ -81,3 +81,5 @@ int main() {
 
 ##### Side Note:
 Collections and iterators together provide a powerful and flexible framework for managing and accessing data in modern programming.
+
+Source: Code Snippets: ChatGPT

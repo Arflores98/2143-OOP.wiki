@@ -14,7 +14,7 @@ An instance variable is a variable defined in a class that is associated with ea
 * They can be explicitly initialized through constructors or instance methods.
 
 4.Access Modifiers:
-* Can be controlled using **public, private, or protected** to restrict access.
+* Can be controlled using `public`, `private`, or `protected` to restrict access.
 
 ![image](https://github.com/user-attachments/assets/79ba2e9a-3295-43b6-a26b-bf5d93ca1693)
 

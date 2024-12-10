@@ -1,5 +1,5 @@
 # File I/O in OOP
-File I/O (Input/Output) in object-oriented programming (OOP) refers to the process of reading data from files (input) and writing data to files (output) using file handling mechanisms provided by the programming language. It allows programs to interact with external storage, enabling data persistence beyond the program's runtime.
+File I/O (Input/Output) refers to the process of reading data from files (input) and writing data to files (output) using file handling mechanisms provided by the programming language. It allows programs to interact with external storage, enabling data persistence beyond the program's runtime.
 
 In OOP, file I/O operations are often encapsulated within classes and methods to align with the principles of modularity, abstraction, and reusability.
 
@@ -12,16 +12,16 @@ In OOP, file I/O operations are often encapsulated within classes and methods to
 3.File Streams:
 * Objects representing connections to a file, used to facilitate file I/O operations.
 * Common types in C++:
->* **ifstream** (input file stream): For reading files.
->* **ofstream** (output file stream): For writing to files.
->* **fstream** (file stream): For both reading and writing.
+>* `ifstream` (input file stream): For reading files.
+>* `ofstream` (output file stream): For writing to files.
+>* `fstream` (file stream): For both reading and writing.
 
 4.File Modes:
 * Modes determine how a file is opened (e.g., read-only, write-only, append).
 * Examples in C++:
->* **ios::in:** Open for input (reading).
->* **ios::out:** Open for output (writing).
->* **ios::app:** Open for appending to the end of the file.
+>* `ios::in`: Open for input (reading).
+>* `ios::out`: Open for output (writing).
+>* `ios::app`: Open for appending to the end of the file.
 
 5.Error Handling:
 * Checking for errors like a missing file, permission issues, or unexpected data formats.
@@ -110,3 +110,6 @@ public:
 
 
 Source: https://www.seas.upenn.edu/~cis1xx/resources/java/fileIO/introToFileIO.html
+
+Code Snippets: ChatGPT
+

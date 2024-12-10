@@ -16,6 +16,9 @@ An instance variable is a variable defined in a class that is associated with ea
 4.Access Modifiers:
 * Can be controlled using **public, private, or protected** to restrict access.
 
+![image](https://github.com/user-attachments/assets/79ba2e9a-3295-43b6-a26b-bf5d93ca1693)
+
+
 ### Example code:
 ```cpp
 #include <iostream>
@@ -61,3 +64,8 @@ int main() {
 
 3.Reusability:
 * Instance variables, along with methods, make objects reusable and modular.
+
+Source: https://www.geeksforgeeks.org/cpp-variables/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

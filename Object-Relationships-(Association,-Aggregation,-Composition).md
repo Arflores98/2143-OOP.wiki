@@ -8,7 +8,7 @@ Association is a general relationship between two or more classes that shows how
 * Indicates a "uses-a" or "works-with" relationship.
 * Both objects can exist independently of each other.
 * It is typically implemented using references or pointers.
->* Example: A **Teacher** teaches a **Student**. The teacher and student can exist independently.
+>* Example: A `Teacher` teaches a `Student`. The teacher and student can exist independently.
 
 ### Example code:
 ```cpp
@@ -52,7 +52,7 @@ Aggregation is a specialized form of association where one object (the "whole") 
 * Represents a "has-a" relationship.
 * The lifetime of the "part" objects is not tied to the lifetime of the "whole."
 * Implemented by including pointers or references to the part objects.
->* Example: A **Library** has multiple **Books**, but a **Book** can exist outside the **Library**.
+>* Example: A `Library` has multiple `Books`, but a `Book` can exist outside the `Library`.
 
 ### Example code:
 ```cpp
@@ -109,7 +109,7 @@ Composition is a stronger form of aggregation where the "whole" owns the "parts,
 * Represents a "part-of" relationship.
 * The lifetime of the "part" objects is tied to the lifetime of the "whole."
 * When the "whole" is destroyed, the "parts" are also destroyed.
->* Example: A **Car** has an **Engine**, and the **Engine** cannot exist without the **Car**.
+>* Example: A `Car` has an `Engine`, and the `Engine` cannot exist without the `Car`.
 
 ### Example code:
 ```cpp

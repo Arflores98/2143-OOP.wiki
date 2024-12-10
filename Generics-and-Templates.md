@@ -95,3 +95,5 @@ public class GenericMethod {
 
 ## Conclusion:
 Generics and templates are powerful tools for writing efficient, reusable, and type-safe programs, making them essential in object-oriented programming.
+
+Source: Code Snippets: ChatGPT

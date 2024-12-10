@@ -1,22 +1,22 @@
 # Operator Overloading
-It's a feature that allows developers to redefine the behavior of operators (like +, -, *, etc.) for user-defined types such as classes and structures. This makes it possible to perform operations on objects in an intuitive and natural way, similar to built-in types.
+It's a feature that allows developers to redefine the behavior of operators (like `+`, `-`, `*`, etc.) for user-defined types such as classes and structures. This makes it possible to perform operations on objects in an intuitive and natural way, similar to built-in types.
 
-1.Custom Behavior:
-* Operators can be redefined to work with objects of user-defined types.
+1. Custom Behavior:
+    * Operators can be redefined to work with objects of user-defined types.
 
-2.Syntax:
-* Uses the keyword operator followed by the symbol of the operator.
+2. Syntax:
+    * Uses the keyword `operator` followed by the symbol of the operator.
 
-3.Cannot Overload Certain Operators:
+3. Cannot Overload Certain Operators:
 * The following operators cannot be overloaded:
->* **[ . ]** (member access)
->* [ .* ] (member pointer access)
->* **[ :: ]** (scope resolution)
->* **sizeof** (size operator)
->* **typeid** (runtime type information)
+    * `.` (member access)
+    * `.*` (member pointer access)
+    * `::` (scope resolution)
+    * `sizeof` (size operator)
+    * `typeid` (runtime type information)
 
-4.Preserves Original Precedence and Associativity:
-* The precedence and associativity of operators cannot be changed during overloading.
+4. Preserves Original Precedence and Associativity:
+    * The precedence and associativity of operators cannot be changed during overloading.
 
 ## Syntax for Operator Overloading
 ### Example code:
@@ -25,13 +25,13 @@ return_type operator symbol (parameters) {
     // Custom behavior
 }
 ```
-* **return_type:** The type of value the operator returns.
-* **operator:** The keyword used for overloading.
-* **symbol:** The operator being overloaded.
-* **parameters:** Input parameters, often involving the object(s) for the operation.
+* `return_type`: The type of value the operator returns.
+* `operator`: The keyword used for overloading.
+* `symbol`: The operator being overloaded.
+* `parameters`: Input parameters, often involving the object(s) for the operation.
 
 ## Example of Operator Overloading
-Overloading the **+** Operator for a **Complex** Class
+Overloading the `+` Operator for a `Complex` Class
 ### Example code:
 ```cpp
 #include <iostream>
@@ -73,7 +73,7 @@ int main() {
 }
 ```
 ## Overloading Comparison Operators
-Overloading the == Operator
+Overloading the `==` Operator
 ### Example code:
 ```cpp
 #include <iostream>
@@ -110,19 +110,19 @@ int main() {
 ```
 
 ## Types of Operator Overloading
-1. Unary Operators: Operators that operate on a single operand (e.g., -, ++, --).
-* Example: Overloading - for negating a value.
+1. Unary Operators: Operators that operate on a single operand (e.g., `-`, `++`, `--`).
+* Example: Overloading `-` for negating a value.
 ```cpp
 Complex operator-() {
     return Complex(-real, -imag);
 }
 ```
-2. Binary Operators: Operators that operate on two operands (e.g., +, -, *, /).
-* Example: Overloading + for adding two objects (shown above).
+2. Binary Operators: Operators that operate on two operands (e.g., `+`, `-`, `*`, `/`).
+* Example: Overloading `+` for adding two objects (shown above).
 
-3. Relational Operators: Operators used for comparison (e.g., ==, <, >).
+3. Relational Operators: Operators used for comparison (e.g., `==`, `<`, `>`).
 
-4. Input/Output Operators: Overloading << and >> for formatted input and output.
+4. Input/Output Operators: Overloading `<<` and `>>` for formatted input and output.
 * Example:
 ```cpp
 friend ostream& operator<<(ostream& out, const Complex& c) {

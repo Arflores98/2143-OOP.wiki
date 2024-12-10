@@ -51,9 +51,9 @@ When `obj.display()` is called in `D`, the compiler is unable to determine wheth
 
 ## **Key Issues in the Diamond Problem**
 1. Ambiguity:
-    * The derived class (D) inherits multiple versions of the same base class (A), leading to ambiguity when calling members or methods.
+    * The derived class (`D`) inherits multiple versions of the same base class (`A`), leading to ambiguity when calling members or methods.
 2. Redundancy:
-    * The common base class (A) is inherited more than once in the inheritance hierarchy, which can result in duplicate data or methods being inherited.
+    * The common base class (`A`) is inherited more than once in the inheritance hierarchy, which can result in duplicate data or methods being inherited.
 
 
 ***

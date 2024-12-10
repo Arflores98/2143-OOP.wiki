@@ -87,7 +87,24 @@ Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-inte
 1. Abstract Class: Can have member variables, constructors, and both pure virtual and regular methods.
 2. Interface: Typically, a class with all methods as pure virtual and no data members (to mimic interfaces in other languages).
 
-Source: https://www.geeksforgeeks.org/pure-virtual-functions-and-abstract-classes/?ref=gcse_outind
+|Abstract Class | Interface |
+|-------|-------|
+|It contains both declaration and implementation parts| It contains only the declaration of methods, properties, events, or indexers. Default implementations can also be included in interfaces|
+|Multiple inheritance is not achieved by abstract classes | Multiple inheritance is achieved by interface|
+|It contains constructor| It does not contain constructor|
+|Contains static members | Does not contain static members |
+|Contains different types of access modifiers (public, private, protected, etc.)| Only contains public access modifier because everything in the interface is public|
+|The performance is fast | The performance is slow because it requires time to search actual method in the corresponding class |
+|Used to implement the core identity of class | Used to implement peripheral abilities of class|
+|A class can only use one abstract class | Can use multiple interface |
+|If many implementations are of the same kind and use common behavior, then it is superior to use abstract class| If many implementations only share methods, then it is superior to use interface|
+|Can contain methods, fields, constants, etc. | Interface can only contain methods, properties, indexers, events| 
+| ":" can be used for implementing the Abstract class | ":" and "," can be used for implementing the Interface|
+|Can be fully, partially or not implemented| Should be fully implemented|
+To declare it, we use abstract keyword| To declare it, we use interface keyword|
+|Ex. public abstract class Fruits {public abstract void Mango ();} | Ex. public interface Readable {void read ();}|
+
+Source: https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-c-sharp/?ref=gcse_outind
 
 Code Snippets: ChatGPT
 

@@ -80,6 +80,14 @@ int main() {
 3. Flexibility:
 * Instance variables allow unique object states, while static variables allow shared states across objects.
 
+![image](https://github.com/user-attachments/assets/1417ee86-dbfd-4ad7-857a-e485909d7556)
+
+
 ### Real-World Analogy
 * Instance Variable: Like the personal data (name, age) unique to each student in a classroom.
 * Class Variable: Like the school name, which is shared by all students in the class.
+
+Sources: https://www.geeksforgeeks.org/cpp-variables/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

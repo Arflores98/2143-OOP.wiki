@@ -1,8 +1,11 @@
 # Classes and Objects
 ## Class
-A class in object-oriented programming (OOP) is a blueprint or template for creating objects. It defines the properties (attributes) and behaviors (methods) that the objects created from the class will have.
+A class is a blueprint or template for creating objects. It defines the properties (attributes) and behaviors (methods) that the objects created from the class will have.
 
 A class serves as a way to group related data and functions into a single unit.
+
+![image](https://github.com/user-attachments/assets/3afa3b3b-56e7-4dd6-a8f0-0de56d69634b)
+
 
 #### Key points:
 1. **Encapsulation:** Bundles data (attributes) and methods (functions) together.
@@ -35,7 +38,53 @@ Objects represent real-world entities and are used to perform actions defined by
 2. **Occupies Memory:** Unlike a class, an object is stored in memory when it is created.
 3. **Interacts with Other Objects:** Objects communicate by calling each other’s methods.
 
-### Example code: 
+Syntax:
+```cpp
+className ObjectName;
+```
+The data members and member functions of the class can be accessed using the dot(‘.’) operator with the object.
+
+### 1st Example code:
+```cpp
+// C++ program to illustrate how create a simple class and
+// object
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+// Define a class named 'Person'
+class Person {
+public:
+    // Data members
+    string name;
+    int age;
+
+    // Member function to introduce the person
+    void introduce()
+    {
+        cout << "Hi, my name is " << name << " and I am "
+             << age << " years old." << endl;
+    }
+};
+
+int main()
+{
+    // Create an object of the Person class
+    Person person1;
+
+    // accessing data members
+    person1.name = "Alice";
+    person1.age = 30;
+
+    // Call the introduce member method
+    person1.introduce();
+
+    return 0;
+}
+```
+
+### 2nd Example code: 
 ```cpp
 int main() {
     Car car1;  // Creating an object of the Car class
@@ -66,3 +115,8 @@ The Ford is driving at 150 km/h.
 
 ### Conclusion:
 Classes and objects are fundamental to OOP, enabling modular, reusable, and intuitive program design.
+
+Sources: https://www.geeksforgeeks.org/c-classes-and-objects/?ref=gcse_outind
+
+Code Snippets: ChatGPT and geeksforgeeks.org
+

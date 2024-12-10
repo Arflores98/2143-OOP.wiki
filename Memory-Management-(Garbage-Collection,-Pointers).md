@@ -1,5 +1,5 @@
 # Memory Management (Garbage Collection, Pointers)
-Memory management in C++ refers to how memory is allocated, used, and deallocated during a program's execution. It includes both manual memory management (via pointers) and modern techniques like smart pointers introduced in C++11.
+Memory management refers to how memory is allocated, used, and deallocated during a program's execution. It includes both manual memory management (via pointers) and modern techniques like smart pointers introduced in C++11.
 
 1. Static Memory Allocation
 * Memory is allocated at compile time.
@@ -20,6 +20,9 @@ int main() {
 2. Dynamic Memory Allocation
 * Memory is allocated at runtime using the new keyword and deallocated using delete.
 * Allocated memory resides on the heap, which is manually managed by the programmer.
+
+![image](https://github.com/user-attachments/assets/5a74f668-feba-437d-9c08-f5c7d88a2ff9)
+
 
 ### Example code:
 ```cpp
@@ -64,4 +67,9 @@ C++ does not have a built-in garbage collector like Java or Python. Memory manag
 * Use references or smart pointers instead.
 
 ## Conclusion:
-Proper memory management in C++ is crucial for writing efficient, robust, and maintainable programs. Smart pointers have significantly simplified memory handling in modern C++.
+Proper memory management is crucial for writing efficient, robust, and maintainable programs. Smart pointers have significantly simplified memory handling in modern C++.
+
+Sources: https://www.geeksforgeeks.org/new-and-delete-operators-in-cpp-for-dynamic-memory/?ref=gcse_outind
+
+Code Snippets: ChatGPT
+

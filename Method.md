@@ -67,7 +67,7 @@ int main() {
 1.Instance Methods:
 * Operate on instance variables of a class.
 * Require an object to be called.
-> Example: displayDetails() in the code above.
+> Example: `displayDetails()` in the code above.
 
 2.Static Methods:
 * Belong to the class, not any specific object.
@@ -100,5 +100,7 @@ int main() {
 4.Abstraction:
 * Methods hide implementation details and provide a clean interface to users.
 
-Source: Code Snippets: ChatGPT
+Source:  https://www.geeksforgeeks.org/cpp-class-methods/?ref=gcse_outind
+
+Code Snippets: ChatGPT
 

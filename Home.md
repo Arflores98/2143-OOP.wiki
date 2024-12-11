@@ -40,7 +40,7 @@ Welcome to the 2143-OOP wiki!
 [Diamond Problem](./Diamond-Problem)
 > It occurs when a class inherits from two classes that both inherit from a common base class, leading to ambiguity and duplication in the inheritance hierarchy.
 
-[Encapsulation](./Encapsulation]
+[Encapsulation](./Encapsulation)
 > The bundling of data (attributes) and methods (functions) that operate on the data, restricting access to some of the object's components. It helps protect the internal state of an object and ensures that access and modifications are controlled through well-defined interfaces.
 
 [Exception Handling](./Exception-Handling)

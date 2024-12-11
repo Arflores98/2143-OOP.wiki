@@ -17,3 +17,17 @@ Welcome to the 2143-OOP wiki!
 
 [Classes and Objects](./Classes-and-Objects)
 > A class is a blueprint or template for creating objects. It defines the properties (attributes) and behaviors (methods) that the objects created from the class will have.
+
+[Collections and Iterators](./Collections-and-Iterators)
+> An iterator is an object that enables sequential access to elements in a collection without exposing the underlying structure of the collection. Iterators act as a pointer to elements in the container and provide a standardized way to traverse a collection.
+
+[Composition](./Composition)
+> Composition is a design principle where one class contains objects of another class as part of its attributes. It represents a "has-a" relationship, meaning that one class is made up of one or more instances of other classes.
+
+[Concrete Class](./Concrete-Class)
+> It's a class that can be instantiated (i.e., objects can be created from it). Unlike abstract classes, which cannot be instantiated directly, a concrete class provides complete implementations for all its methods, and all of its methods can be invoked on instances of the class.
+
+[Constructors and Destructors](./Constructors-and-Destructors)
+> A constructor is a special type of function in object-oriented programming that is automatically invoked when an object of a class is created. Its primary purpose is to initialize the object’s attributes or perform setup operations.
+> A destructor is a special type of function in object-oriented programming that is automatically invoked when an object goes out of scope or is explicitly deleted. Its primary purpose is to release resources or perform cleanup operations (e.g., deallocate memory).
+

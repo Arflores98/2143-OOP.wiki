@@ -49,3 +49,18 @@ Welcome to the 2143-OOP wiki!
 [File I/O in OOP](./File-I-O-in-OOP)
 > File I/O (Input/Output) refers to the process of reading data from files (input) and writing data to files (output) using file handling mechanisms provided by the programming language. It allows programs to interact with external storage, enabling data persistence beyond the program's runtime.
 
+[Friends](./Friends)
+> In C++, it's a function or class that is granted special access to the private and protected members of another class. By default, private and protected members of a class cannot be accessed directly by non-member functions or other classes. However, by declaring a function or another class as a friend, the class gives explicit permission to access its private and protected members.
+
+[Generics and Templates](./Generics-and-Templates)
+> Generics and Templates, in C++, are programming constructs that enable code reusability and type safety by allowing developers to write generic, type-independent code that can operate on a variety of data types.
+
+[Inheritance](./Inheritance)
+> Inheritance allows one class (the child class or subclass) to inherit the properties and behaviors of another class (the parent class or superclass). This enables reuse of existing code and facilitates the creation of hierarchical relationships between classes.
+
+[Instance Variable](./Instance-Variable)
+> An instance variable is a variable defined in a class that is associated with each instance (or object) of that class. It represents the state or attributes of the object and is unique to each object. Instance variables are created when an object is instantiated and destroyed when the object is destroyed.
+
+[Instantiate](./Instantiate)
+> To instantiate means to create an instance of a class, i.e., to create an actual object from a class blueprint. An instance is a specific occurrence of a class, where the class defines the properties and behaviors (methods), but the instance holds actual values for those properties and can execute the class's behaviors. In simpler terms, instantiating a class means creating an object that is based on that class definition.
+

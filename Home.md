@@ -115,6 +115,9 @@ In C++, multiple inheritance is supported, making it possible to create complex 
 [Public / Private / Protected](./Public---Private---Protected)
 > Public, private, and protected are access specifiers that determine the visibility and accessibility of members (variables and methods) in a class. These specifiers define how the members of a class can be accessed in relation to other parts of the program, including derived classes.
 
+[SFML Definition](./SFML-Definition)
+> SFML (Simple and Fast Multimedia Library) is a cross-platform multimedia library designed to provide an easy and fast way to handle graphics, audio, input, and networking in C++ programs. It is often used for creating 2D games and multimedia applications.
+
 [SOLID Principles](./SOLID-Principles)
 > They are a set of design guidelines that promote maintainable, scalable, and robust software systems and they represent five core principles to guide developers in creating clean and efficient code.
 

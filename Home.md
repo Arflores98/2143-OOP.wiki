@@ -55,6 +55,8 @@ Welcome to the 2143-OOP wiki!
 [Generics and Templates](./Generics-and-Templates)
 > Generics and Templates, in C++, are programming constructs that enable code reusability and type safety by allowing developers to write generic, type-independent code that can operate on a variety of data types.
 
+>In C++, templates are the mechanism used to create generic classes and functions.
+
 [Inheritance](./Inheritance)
 > Inheritance allows one class (the child class or subclass) to inherit the properties and behaviors of another class (the parent class or superclass). This enables reuse of existing code and facilitates the creation of hierarchical relationships between classes.
 
@@ -63,6 +65,17 @@ Welcome to the 2143-OOP wiki!
 
 [Instantiate](./Instantiate)
 > To instantiate means to create an instance of a class, i.e., to create an actual object from a class blueprint. An instance is a specific occurrence of a class, where the class defines the properties and behaviors (methods), but the instance holds actual values for those properties and can execute the class's behaviors. In simpler terms, instantiating a class means creating an object that is based on that class definition.
+
+[Member Variable](./Member-Variable)
+> A member variable is a variable that is declared within a class and is a part of its definition. It can hold data related to the objects of the class. Member variables define the state or attributes of the class and its objects.
+
+[Memory Management (Garbage Collection, Pointers)](./Memory-Management-(Garbage-Collection,-Pointers))
+> Memory management refers to how memory is allocated, used, and deallocated during a program's execution. It includes both manual memory management (via pointers) and modern techniques like smart pointers introduced in C++11.
+
+[Method](./Method)
+> A method is a function that is defined within a class and is associated with an object. Methods describe the behavior or operations that an object of the class can perform.
+
+
 
 [Method Overloading](./Method-Overloading)
 > Defining multiple functions in the same class with the same name but with different parameter lists (type, number, or order of parameters). It allows a function to perform different tasks based on the arguments provided, enhancing code readability and reusability.

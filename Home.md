@@ -20,6 +20,7 @@ Welcome to the 2143-OOP wiki!
 
 [Collections and Iterators](./Collections-and-Iterators)
 > In programming, a collection is a container or data structure used to store multiple elements, typically of the same type, in an organized way. Collections allow for efficient storage, retrieval, and manipulation of groups of objects or data elements.
+
 > An iterator is an object that enables sequential access to elements in a collection without exposing the underlying structure of the collection. Iterators act as a pointer to elements in the container and provide a standardized way to traverse a collection.
 
 [Composition](./Composition)
@@ -30,5 +31,21 @@ Welcome to the 2143-OOP wiki!
 
 [Constructors and Destructors](./Constructors-and-Destructors)
 > A constructor is a special type of function in object-oriented programming that is automatically invoked when an object of a class is created. Its primary purpose is to initialize the object’s attributes or perform setup operations.
+
 > A destructor is a special type of function in object-oriented programming that is automatically invoked when an object goes out of scope or is explicitly deleted. Its primary purpose is to release resources or perform cleanup operations (e.g., deallocate memory).
+
+[Design Patterns (e.g., Singleton, Factory, Observer)](./Design-Patterns-(e.g.,-Singleton,-Factory,-Observer))
+> Design patterns in software engineering are reusable solutions to common problems encountered in software design. They are not code but templates or guidelines that help developers design flexible, maintainable, and scalable systems.
+
+[Diamond Problem](./Diamond-Problem)
+> It occurs when a class inherits from two classes that both inherit from a common base class, leading to ambiguity and duplication in the inheritance hierarchy.
+
+[Encapsulation](./Encapsulation]
+> The bundling of data (attributes) and methods (functions) that operate on the data, restricting access to some of the object's components. It helps protect the internal state of an object and ensures that access and modifications are controlled through well-defined interfaces.
+
+[Exception Handling](./Exception-Handling)
+> A mechanism in programming that allows developers to manage runtime errors or exceptions in a controlled manner, ensuring the program can handle unexpected situations without crashing or producing incorrect results. It provides a way to transfer control from the point where an error occurs to a designated block of code that handles the error.
+
+[File I/O in OOP](./File-I-O-in-OOP)
+> File I/O (Input/Output) refers to the process of reading data from files (input) and writing data to files (output) using file handling mechanisms provided by the programming language. It allows programs to interact with external storage, enabling data persistence beyond the program's runtime.
 

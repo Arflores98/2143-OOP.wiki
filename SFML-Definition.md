@@ -80,7 +80,7 @@ In summary, SFML is a versatile, beginner-friendly multimedia library for C++ th
 
 In SFML, Drawable and Transformable are two key base classes used for handling and rendering 2D graphical objects. These classes simplify the process of displaying and manipulating objects like shapes, sprites, and text on the screen.
 
-1. **Drawable**
+## 1. **Drawable**
 The `sf::Drawable` class is an abstract base class that defines how an object can be drawn on an SFML render target (e.g., a window or render texture). Any class derived from `sf::Drawable` must implement the `draw` functionality.
 
 **Key Features:**
@@ -136,7 +136,7 @@ int main() {
 * The `CustomShape` class inherits from `sf::Drawable`.
 * The `draw()` function is overridden to define how the object is drawn on the render target.
 
-2. **Transformable**
+## 2. **Transformable**
 The `sf::Transformable` class is a base class that provides functionality for applying **transformations** to 2D objects, such as:
 
 * Position

@@ -19,6 +19,7 @@ Welcome to the 2143-OOP wiki!
 > A class is a blueprint or template for creating objects. It defines the properties (attributes) and behaviors (methods) that the objects created from the class will have.
 
 [Collections and Iterators](./Collections-and-Iterators)
+> In programming, a collection is a container or data structure used to store multiple elements, typically of the same type, in an organized way. Collections allow for efficient storage, retrieval, and manipulation of groups of objects or data elements.
 > An iterator is an object that enables sequential access to elements in a collection without exposing the underlying structure of the collection. Iterators act as a pointer to elements in the container and provide a standardized way to traverse a collection.
 
 [Composition](./Composition)

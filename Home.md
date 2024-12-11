@@ -121,3 +121,14 @@ In C++, multiple inheritance is supported, making it possible to create complex 
 [Static (Methods and Variables)](./Static-(Methods-and-Variables))
 > Static methods and variables are special class members associated with the class itself rather than any specific instance of the class. They are shared among all instances of the class and can be accessed without creating an object of the class.
 
+[Testing in OOP (Unit Testing, Test-Driven Development)](./Testing-in-OOP-(Unit-Testing,-Test‐Driven-Development))
+> It involves verifying that individual components (classes, methods, and objects) work as intended and that the system behaves correctly as a whole. It ensures the software's functionality, reliability, and performance.
+
+[UML Diagrams and Modeling](./UML-Diagrams-and-Modeling)
+> 1. Visualize: Provides a graphical representation of system components and their relationships.
+2. Document: Serves as a blueprint for implementation or as documentation for maintenance.
+3. Design: Facilitates planning and design before implementation begins.
+4. Communicate: Ensures all stakeholders have a shared understanding of the system.
+
+[Virtual](./Virtual)
+> It's used to enable runtime polymorphism, primarily in the context of inheritance and function overriding. It allows derived classes to override methods in the base class, ensuring the correct method is called for an object, regardless of the type of reference or pointer being used.

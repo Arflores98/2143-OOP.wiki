@@ -105,3 +105,19 @@ In C++, multiple inheritance is supported, making it possible to create complex 
 [Overriding](./Overriding)
 > It refers to the process where a subclass (derived class) provides a specific implementation of a method that is already defined in its superclass (base class). The overridden method in the derived class replaces the method in the base class for objects of the derived class, allowing for customized behavior. Overriding is a key concept in polymorphism, enabling derived classes to change or extend the behavior of base class methods.
 
+[Polymorphism](./Polymorphism)
+> It's the ability of a single interface, function, or operator to behave differently based on the context or the object it operates upon. It allows objects of different types to be treated as objects of a common base type, enabling flexibility and extensibility in code.
+
+> Compile-Time Polymorphism (Static Binding/Early Binding):
+
+>Runtime Polymorphism (Dynamic Binding/Late Binding):
+
+[Public / Private / Protected](./Public---Private---Protected)
+> Public, private, and protected are access specifiers that determine the visibility and accessibility of members (variables and methods) in a class. These specifiers define how the members of a class can be accessed in relation to other parts of the program, including derived classes.
+
+[SOLID Principles](./SOLID-Principles)
+> They are a set of design guidelines that promote maintainable, scalable, and robust software systems and they represent five core principles to guide developers in creating clean and efficient code.
+
+[Static (Methods and Variables)](./Static-(Methods-and-Variables))
+> Static methods and variables are special class members associated with the class itself rather than any specific instance of the class. They are shared among all instances of the class and can be accessed without creating an object of the class.
+

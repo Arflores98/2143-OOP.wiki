@@ -64,3 +64,31 @@ Welcome to the 2143-OOP wiki!
 [Instantiate](./Instantiate)
 > To instantiate means to create an instance of a class, i.e., to create an actual object from a class blueprint. An instance is a specific occurrence of a class, where the class defines the properties and behaviors (methods), but the instance holds actual values for those properties and can execute the class's behaviors. In simpler terms, instantiating a class means creating an object that is based on that class definition.
 
+[Method Overloading](./Method-Overloading)
+> Defining multiple functions in the same class with the same name but with different parameter lists (type, number, or order of parameters). It allows a function to perform different tasks based on the arguments provided, enhancing code readability and reusability.
+
+[Multiple Inheritance](./Multiple-Inheritance)
+> It allows a class to inherit attributes and behaviors (methods) from more than one base class. This means the derived class can access and use properties and methods of all its parent classes.
+In C++, multiple inheritance is supported, making it possible to create complex hierarchies by combining functionality from multiple classes.
+
+[Multithreading in OOP (time permitting)](./Multithreading-in-OOP-(time-permitting))
+> A program to execute multiple threads concurrently, where each thread represents a separate path of execution. It is commonly used to perform multiple tasks simultaneously, enhancing the performance and responsiveness of an application.
+
+[Object Relationships (Association, Aggregation, Composition)](./Object-Relationships-(Association,-Aggregation,-Composition))
+> Object relationships define how objects of different classes interact with each other. These relationships help in modeling real-world scenarios and structuring the system effectively. The key types of object relationships are association, aggregation, and composition.
+
+[Object‐Oriented Design Principles](./Object‐Oriented-Design-Principles)
+> Object-Oriented Design Principles are guidelines or best practices that help developers design software systems in a structured, reusable, and maintainable way using object-oriented programming (OOP). These principles aim to enhance code readability, minimize complexity, and promote extensibility and reusability of software components.
+
+[Operator Overloading](./Operator-Overloading)
+> It's a feature that allows developers to redefine the behavior of operators (like +, -, *, etc.) for user-defined types such as classes and structures. This makes it possible to perform operations on objects in an intuitive and natural way, similar to built-in types.
+
+[Operator Overloading updated](./Operator-Overloading-updated)
+> It allows you to define or modify the behavior of existing operators (such as +, -, *, ==, etc.) for user-defined types (e.g., classes or structs). This feature enables you to use operators in a way that makes sense for your custom types, allowing them to behave similarly to built-in types.
+
+[Overloading](./Overloading)
+> The ability to define multiple functions or operators with the same name but with different parameters or implementations. It allows programmers to use a single name to represent multiple functionalities, making code more intuitive and versatile.
+
+[Overriding](./Overriding)
+> It refers to the process where a subclass (derived class) provides a specific implementation of a method that is already defined in its superclass (base class). The overridden method in the derived class replaces the method in the base class for objects of the derived class, allowing for customized behavior. Overriding is a key concept in polymorphism, enabling derived classes to change or extend the behavior of base class methods.
+
